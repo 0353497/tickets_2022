@@ -6,9 +6,9 @@ plugins {
 }
 
 android {
-    namespace = "com.example.tickets_2022"
+    namespace = "edu.ws2022.aNIEK.am"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -24,8 +24,8 @@ android {
         applicationId = "com.example.tickets_2022"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = 24
-        targetSdk = 24
+        minSdk = 33
+        targetSdk = 33
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
